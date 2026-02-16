@@ -6,7 +6,7 @@ const app = express();
 
 app.use(express.static("public"));
 
-const API_KEY = process.env.API_KEY;
+const API_KEY = process.env.YOUTUBE_API_KEY;
 
 app.get("/playlist-time", async (req, res) => {
 
